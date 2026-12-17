@@ -7,17 +7,36 @@
     "headline": "Up to 84% off shared hosting, from $1.91/mo",
     "details": "HostArmada takes 84% off its shared plans on the first billing term. Renewals use the regular price shown below.",
     "plans": [
-      { "name": "Start Dock", "price": "$1.91/mo", "note": "Regular $11.95/mo" },
-      { "name": "Web Warp", "price": "$2.98/mo", "note": "Regular $18.65/mo" },
-      { "name": "Speed Reaper", "price": "$3.51/mo", "note": "Regular $21.95/mo" }
+      {
+        "name": "Start Dock",
+        "price": "$1.91/mo",
+        "note": "Regular $11.95/mo"
+      },
+      {
+        "name": "Web Warp",
+        "price": "$2.98/mo",
+        "note": "Regular $18.65/mo"
+      },
+      {
+        "name": "Speed Reaper",
+        "price": "$3.51/mo",
+        "note": "Regular $21.95/mo"
+      }
     ],
-    "perks": ["Free domain with the plan", "45-day money-back guarantee"],
+    "perks": [
+      "Free domain with the plan",
+      "45-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "Cloud-based shared hosting with cPanel and a LiteSpeed plus NGINX stack. A good pick for small sites that want speed without paying managed hosting prices.",
     "best_for": "Bloggers and small business sites on a budget",
     "go_url": "https://onlinedecoded.com/go/hostarmada/",
     "review_url": "https://onlinedecoded.com/hostarmada-review/",
-    "source": { "type": "vendor", "url": "https://hostarmada.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://hostarmada.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "greengeeks",
@@ -27,17 +46,36 @@
     "headline": "Up to 87% off eco-friendly hosting, from $1.95/mo",
     "details": "Holiday pricing on the 12-month term, prepaid. Each plan renews at its regular monthly price.",
     "plans": [
-      { "name": "Lite", "price": "$1.95/mo", "note": "Save 87%, renews at $14.95/mo" },
-      { "name": "Pro", "price": "$3.95/mo", "note": "Save 80%, renews at $19.95/mo" },
-      { "name": "Premium", "price": "$6.95/mo", "note": "Save 78%, renews at $31.95/mo" }
+      {
+        "name": "Lite",
+        "price": "$1.95/mo",
+        "note": "Save 87%, renews at $14.95/mo"
+      },
+      {
+        "name": "Pro",
+        "price": "$3.95/mo",
+        "note": "Save 80%, renews at $19.95/mo"
+      },
+      {
+        "name": "Premium",
+        "price": "$6.95/mo",
+        "note": "Save 78%, renews at $31.95/mo"
+      }
     ],
-    "perks": ["30-day money-back guarantee", "300% renewable energy match"],
+    "perks": [
+      "30-day money-back guarantee",
+      "300% renewable energy match"
+    ],
     "coupon": null,
     "summary": "Shared hosting that offsets its energy use. Solid for small sites, but watch the renewal price.",
     "best_for": "Site owners who care about green hosting",
     "go_url": "https://onlinedecoded.com/go/greengeeks/",
     "review_url": "https://onlinedecoded.com/greengeeks-review/",
-    "source": { "type": "vendor", "url": "https://www.greengeeks.com/shared-hosting/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.greengeeks.com/shared-hosting/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "siteground",
@@ -47,37 +85,36 @@
     "headline": "Save up to 77% on hosting, from $3.99/mo",
     "details": "Intro prices are prepaid for 12 months. After that, each plan renews at the regular price below.",
     "plans": [
-      { "name": "StartUp", "price": "$3.99/mo", "note": "Renews at $17.99/mo" },
-      { "name": "GrowBig", "price": "$6.69/mo", "note": "Renews at $29.99/mo" },
-      { "name": "GoGeek", "price": "$10.69/mo", "note": "Renews at $44.99/mo" }
+      {
+        "name": "StartUp",
+        "price": "$3.99/mo",
+        "note": "Renews at $17.99/mo"
+      },
+      {
+        "name": "GrowBig",
+        "price": "$6.69/mo",
+        "note": "Renews at $29.99/mo"
+      },
+      {
+        "name": "GoGeek",
+        "price": "$10.69/mo",
+        "note": "Renews at $44.99/mo"
+      }
     ],
-    "perks": ["30-day money-back guarantee", "Free first site migration"],
+    "perks": [
+      "30-day money-back guarantee",
+      "Free first site migration"
+    ],
     "coupon": null,
     "summary": "Well-known host with Google Cloud servers and strong support. Intro prices are low, but renewals are among the highest in shared hosting.",
     "best_for": "Site owners who value support over the lowest renewal price",
     "go_url": "https://onlinedecoded.com/go/siteground/",
     "review_url": "https://onlinedecoded.com/siteground-review/",
-    "source": { "type": "vendor", "url": "https://www.siteground.com/web-hosting.htm", "checked": "2026-12-17" }
-  },
-  {
-    "slug": "bluehost",
-    "name": "Bluehost",
-    "category": "web-hosting",
-    "badge": "64% off",
-    "headline": "Save 64% on the Starter plan, now $4.99/mo",
-    "details": "Prices below are for a 12-month term. Each plan renews at its regular price.",
-    "plans": [
-      { "name": "Starter", "price": "$4.99/mo", "note": "Save 64%, renews at $13.79/mo" },
-      { "name": "Business", "price": "$7.99/mo", "note": "Renews at $18.29/mo" },
-      { "name": "eCommerce Essentials", "price": "$15.99/mo", "note": "Renews at $27.49/mo" }
-    ],
-    "perks": ["Free domain for the first year on 12 or 36-month terms", "30-day money-back guarantee"],
-    "coupon": null,
-    "summary": "Beginner-friendly host with a simple WordPress setup. Cheap to start, but add-ons and renewals raise the real cost.",
-    "best_for": "First-time site owners who want an easy start",
-    "go_url": "https://onlinedecoded.com/go/bluehost/",
-    "review_url": "https://onlinedecoded.com/bluehost-review/",
-    "source": { "type": "vendor", "url": "https://www.bluehost.com/hosting/shared", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.siteground.com/web-hosting.htm",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "fastcomet",
@@ -87,18 +124,41 @@
     "headline": "Intro prices from $3.99/mo on cloud hosting",
     "details": "The promotional price covers your first term only. It then renews at the regular rate shown below.",
     "plans": [
-      { "name": "Entry plan", "price": "$3.99/mo", "note": "Regular $11.95/mo" },
-      { "name": "Second plan", "price": "$4.99/mo", "note": "Regular $14.95/mo" },
-      { "name": "Third plan", "price": "$7.99/mo", "note": "Regular $20.95/mo" },
-      { "name": "Top plan", "price": "$9.99/mo", "note": "Regular $28.95/mo" }
+      {
+        "name": "Entry plan",
+        "price": "$3.99/mo",
+        "note": "Regular $11.95/mo"
+      },
+      {
+        "name": "Second plan",
+        "price": "$4.99/mo",
+        "note": "Regular $14.95/mo"
+      },
+      {
+        "name": "Third plan",
+        "price": "$7.99/mo",
+        "note": "Regular $20.95/mo"
+      },
+      {
+        "name": "Top plan",
+        "price": "$9.99/mo",
+        "note": "Regular $28.95/mo"
+      }
     ],
-    "perks": ["30-day money-back guarantee", "Free CDN"],
+    "perks": [
+      "30-day money-back guarantee",
+      "Free CDN"
+    ],
     "coupon": null,
     "summary": "Low-cost cloud hosting that tested fast, though not quite as fast as its marketing claims. Compare the intro and renewal prices on the order page.",
     "best_for": "Budget sites that still want decent speed",
     "go_url": "https://onlinedecoded.com/go/fastcomet/",
     "review_url": "https://onlinedecoded.com/fastcomet-review/",
-    "source": { "type": "vendor", "url": "https://www.fastcomet.com/pricing", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.fastcomet.com/pricing",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "accuweb-hosting",
@@ -108,13 +168,20 @@
     "headline": "Save up to 60% on web hosting with 36-month terms",
     "details": "The pricing page shows savings of up to 60% when you prepay 36 months. Prices are shown in your local currency at checkout.",
     "plans": [],
-    "perks": ["30-day money-back guarantee", "Data centers in the US, UK, Germany, Singapore, India, Australia and South Africa"],
+    "perks": [
+      "30-day money-back guarantee",
+      "Data centers in the US, UK, Germany, Singapore, India, Australia and South Africa"
+    ],
     "coupon": null,
     "summary": "A host with a wide range of Linux, Windows and VPS plans and many data center locations. Useful if you need Windows hosting.",
     "best_for": "Sites that need Windows or a specific data center",
     "go_url": "https://onlinedecoded.com/go/accuwebhosting/",
     "review_url": "https://onlinedecoded.com/accuweb-hosting-review/",
-    "source": { "type": "vendor", "url": "https://www.accuwebhosting.com/web-hosting/linux", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.accuwebhosting.com/web-hosting/linux",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "interserver",
@@ -124,53 +191,81 @@
     "headline": "First month of hosting for $2.50, then $7/mo",
     "details": "Standard web hosting starts at $2.50 for the first month on monthly billing. Longer terms also get a discounted first payment.",
     "plans": [
-      { "name": "Monthly", "price": "$2.50 first month", "note": "Then $7/mo" },
-      { "name": "6 months", "price": "$15", "note": "Renews at $42" },
-      { "name": "12 months", "price": "$30", "note": "Renews at $84" },
-      { "name": "24 months", "price": "$60", "note": "Renews at $168" }
+      {
+        "name": "Monthly",
+        "price": "$2.50 first month",
+        "note": "Then $7/mo"
+      },
+      {
+        "name": "6 months",
+        "price": "$15",
+        "note": "Renews at $42"
+      },
+      {
+        "name": "12 months",
+        "price": "$30",
+        "note": "Renews at $84"
+      },
+      {
+        "name": "24 months",
+        "price": "$60",
+        "note": "Renews at $168"
+      }
     ],
-    "perks": ["Free website transfer help", "Monthly billing available"],
+    "perks": [
+      "Free website transfer help",
+      "Monthly billing available"
+    ],
     "coupon": null,
     "summary": "Plain, no-hype hosting with steady pricing. You skip the big intro discount, and you also skip the big renewal jump.",
     "best_for": "People who hate renewal surprises",
     "go_url": "https://onlinedecoded.com/go/interserver/",
     "review_url": "https://onlinedecoded.com/interserver-review/",
-    "source": { "type": "vendor", "url": "https://www.interserver.net/webhosting/", "checked": "2026-12-17" }
-  },
-  {
-    "slug": "templ",
-    "name": "Templ",
-    "category": "web-hosting",
-    "badge": "1 month free",
-    "headline": "10-day free trial, plus 1 month free on annual billing",
-    "details": "Start with a free 10-day trial, no credit card needed. Annual billing gives you 1 month free. Plans are priced per site, and the Micro plan starts at $16 a month.",
-    "plans": [
-      { "name": "Micro", "price": "$16/mo", "note": "1 shared CPU core" },
-      { "name": "Small", "price": "$30/mo", "note": "2 shared CPU cores" }
-    ],
-    "perks": ["10-day free trial, no card needed", "Unlimited free migrations"],
-    "coupon": null,
-    "summary": "Managed WordPress hosting with one private cloud server per site. The price you see is the price you keep, with no intro discount that jumps later.",
-    "best_for": "Owners of a few important WordPress sites",
-    "go_url": "https://onlinedecoded.com/go/templ/",
-    "review_url": "https://onlinedecoded.com/templ-review/",
-    "source": { "type": "vendor", "url": "https://templ.io/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.interserver.net/webhosting/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "hosting-com",
     "name": "Hosting.com (A2 Hosting)",
     "category": "web-hosting",
-    "badge": null,
-    "headline": "New Year pricing on shared hosting",
-    "details": "A2 Hosting is now Hosting.com. Its site advertises New Year pricing on shared hosting, but plan prices only show at checkout, so open the official site for today's price.",
-    "plans": [],
-    "perks": ["30-day money-back guarantee", "Free managed migration"],
+    "badge": "86% off",
+    "headline": "Up to 86% off shared hosting, from $1.99/mo",
+    "details": "A2 Hosting is now Hosting.com. Deal prices are for a 4-year term, paid upfront. Each plan then renews at its regular monthly price.",
+    "plans": [
+      {
+        "name": "Starter (5 sites)",
+        "price": "$1.99/mo",
+        "note": "Was $13.99, 86% off. $95.49 today, renews at $13.99/mo"
+      },
+      {
+        "name": "Pro (10 sites)",
+        "price": "$3.79/mo",
+        "note": "Was $19.99, 81% off. $181.93 today, renews at $19.99/mo"
+      },
+      {
+        "name": "Max (50 sites)",
+        "price": "$7.79/mo",
+        "note": "Was $27.99, 72% off. $373.90 today, renews at $27.99/mo"
+      }
+    ],
+    "perks": [
+      "30-day money-back guarantee",
+      "Free domain, SSL and daily backups",
+      "Free managed migration"
+    ],
     "coupon": null,
     "summary": "The former A2 Hosting, known for speed-focused shared plans. Check the current plans and renewal prices before you commit.",
     "best_for": "Sites that need fast shared hosting",
     "go_url": "https://onlinedecoded.com/go/a2hosting/",
     "review_url": "https://onlinedecoded.com/a2-hosting-review/",
-    "source": { "type": "vendor", "url": "https://hosting.com/hosting/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://hosting.com/hosting/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "divi",
@@ -180,18 +275,41 @@
     "headline": "Divi for $89/year or $249 once for lifetime access",
     "details": "Both plans cover unlimited sites. Elegant Themes also advertises savings of up to 72% when you choose Divi Pro.",
     "plans": [
-      { "name": "Divi yearly", "price": "$89/year", "note": "Unlimited sites" },
-      { "name": "Divi lifetime", "price": "$249 once", "note": "No renewals" },
-      { "name": "Divi Pro", "price": "$277/year", "note": "Adds AI, Cloud, VIP support and team seats" },
-      { "name": "Lifetime + Pro", "price": "$297 today", "note": "Lifetime Divi with Pro services" }
+      {
+        "name": "Divi yearly",
+        "price": "$89/year",
+        "note": "Unlimited sites"
+      },
+      {
+        "name": "Divi lifetime",
+        "price": "$249 once",
+        "note": "No renewals"
+      },
+      {
+        "name": "Divi Pro",
+        "price": "$277/year",
+        "note": "Adds AI, Cloud, VIP support and team seats"
+      },
+      {
+        "name": "Lifetime + Pro",
+        "price": "$297 today",
+        "note": "Lifetime Divi with Pro services"
+      }
     ],
-    "perks": ["Unlimited sites", "30-day risk-free period"],
+    "perks": [
+      "Unlimited sites",
+      "30-day risk-free period"
+    ],
     "coupon": null,
     "summary": "Visual theme and page builder from Elegant Themes. Divi 5 is a rebuild that fixes much of the old speed and lock-in trouble.",
     "best_for": "Designers who build many sites",
     "go_url": "https://onlinedecoded.com/go/elegantthemes/",
     "review_url": "https://onlinedecoded.com/divi-review/",
-    "source": { "type": "vendor", "url": "https://www.elegantthemes.com/join/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.elegantthemes.com/join/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "astra",
@@ -201,18 +319,41 @@
     "headline": "Save up to $150 on Astra plans, lifetime from $249",
     "details": "Introductory pricing on the first year. Renewals are at full price.",
     "plans": [
-      { "name": "Entry plan", "price": "$99/year", "note": "Was $149, renews at $149/yr" },
-      { "name": "Middle plan", "price": "$199/year", "note": "Was $299, renews at $299/yr" },
-      { "name": "Top plan", "price": "$279/year", "note": "Was $429, renews at $429/yr" },
-      { "name": "Lifetime", "price": "$249 once", "note": "Was $349, no renewals" }
+      {
+        "name": "Entry plan",
+        "price": "$99/year",
+        "note": "Was $149, renews at $149/yr"
+      },
+      {
+        "name": "Middle plan",
+        "price": "$199/year",
+        "note": "Was $299, renews at $299/yr"
+      },
+      {
+        "name": "Top plan",
+        "price": "$279/year",
+        "note": "Was $429, renews at $429/yr"
+      },
+      {
+        "name": "Lifetime",
+        "price": "$249 once",
+        "note": "Was $349, no renewals"
+      }
     ],
-    "perks": ["Free version on WordPress.org", "14-day risk-free guarantee"],
+    "perks": [
+      "Free version on WordPress.org",
+      "14-day risk-free guarantee"
+    ],
     "coupon": null,
     "summary": "A popular all-round theme with strong WooCommerce support and lots of starter templates.",
     "best_for": "Store owners and template fans",
     "go_url": "https://onlinedecoded.com/go/astra/",
     "review_url": "https://onlinedecoded.com/astra-theme-review/",
-    "source": { "type": "vendor", "url": "https://wpastra.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://wpastra.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "generatepress",
@@ -222,19 +363,46 @@
     "headline": "Free theme, GP Premium for $59/year",
     "details": "The core theme is free. GP Premium is $59 a year. GeneratePress One bundles GP Premium with GenerateBlocks Pro and comes in yearly or lifetime plans.",
     "plans": [
-      { "name": "GP Premium", "price": "$59/year", "note": "Theme upgrade only" },
-      { "name": "GeneratePress One, 1 site", "price": "$99/year", "note": "" },
-      { "name": "GeneratePress One, 10 sites", "price": "$149/year", "note": "" },
-      { "name": "GeneratePress One, 100 sites", "price": "$199/year", "note": "" },
-      { "name": "GeneratePress One, lifetime", "price": "$596 once", "note": "Up to 100 sites" }
+      {
+        "name": "GP Premium",
+        "price": "$59/year",
+        "note": "Theme upgrade only"
+      },
+      {
+        "name": "GeneratePress One, 1 site",
+        "price": "$99/year",
+        "note": ""
+      },
+      {
+        "name": "GeneratePress One, 10 sites",
+        "price": "$149/year",
+        "note": ""
+      },
+      {
+        "name": "GeneratePress One, 100 sites",
+        "price": "$199/year",
+        "note": ""
+      },
+      {
+        "name": "GeneratePress One, lifetime",
+        "price": "$596 once",
+        "note": "Up to 100 sites"
+      }
     ],
-    "perks": ["Free version on WordPress.org", "30-day refund window"],
+    "perks": [
+      "Free version on WordPress.org",
+      "30-day refund window"
+    ],
     "coupon": null,
     "summary": "A light, fast theme that stays out of your way. No cheap first year that jumps at renewal.",
     "best_for": "Bloggers who care about page speed",
     "go_url": "https://onlinedecoded.com/go/generatepress/",
     "review_url": "https://onlinedecoded.com/generatepress-review/",
-    "source": { "type": "vendor", "url": "https://generatepress.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://generatepress.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "kadence",
@@ -244,13 +412,19 @@
     "headline": "Free theme, paid plans from about $99/year",
     "details": "The Kadence theme is free. Kadence pricing now lives on Liquid Web's site, so click through to see today's plans.",
     "plans": [],
-    "perks": ["Free version on WordPress.org"],
+    "perks": [
+      "Free version on WordPress.org"
+    ],
     "coupon": null,
     "summary": "A fast theme with a great header builder and a big template library. The free version already does a lot.",
     "best_for": "People who want design freedom without a heavy builder",
     "go_url": "https://onlinedecoded.com/go/kadencewp/",
     "review_url": "https://onlinedecoded.com/kadence-wp-review/",
-    "source": { "type": "review", "url": "https://onlinedecoded.com/kadence-wp-review/", "checked": "2026-12-05" }
+    "source": {
+      "type": "review",
+      "url": "https://onlinedecoded.com/kadence-wp-review/",
+      "checked": "2026-12-05"
+    }
   },
   {
     "slug": "wp-rocket",
@@ -260,17 +434,36 @@
     "headline": "30% off WP Rocket, from $3.49/mo billed yearly",
     "details": "All plans are 30% off and billed yearly. You can try it free for 14 days.",
     "plans": [
-      { "name": "Single (1 site)", "price": "$3.49/mo", "note": "Was $5/mo" },
-      { "name": "Plus (3 sites)", "price": "$6.99/mo", "note": "Was $10/mo" },
-      { "name": "Multi (50 sites)", "price": "$17.49/mo", "note": "Was $25/mo" }
+      {
+        "name": "Single (1 site)",
+        "price": "$3.49/mo",
+        "note": "Was $5/mo"
+      },
+      {
+        "name": "Plus (3 sites)",
+        "price": "$6.99/mo",
+        "note": "Was $10/mo"
+      },
+      {
+        "name": "Multi (50 sites)",
+        "price": "$17.49/mo",
+        "note": "Was $25/mo"
+      }
     ],
-    "perks": ["14-day free trial", "14-day money-back guarantee"],
+    "perks": [
+      "14-day free trial",
+      "14-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "A caching plugin that speeds up WordPress with almost no setup. Worth it if free caching plugins feel too fiddly.",
     "best_for": "Site owners who want speed without tuning",
     "go_url": "https://onlinedecoded.com/go/wprocket/",
     "review_url": "https://onlinedecoded.com/wp-rocket-review/",
-    "source": { "type": "vendor", "url": "https://wp-rocket.me/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://wp-rocket.me/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "wpforms",
@@ -280,18 +473,41 @@
     "headline": "50% off every WPForms plan, from $49.50/year",
     "details": "Introductory pricing takes 50% off all plans. Renewals are at full price.",
     "plans": [
-      { "name": "Basic", "price": "$49.50/year", "note": "Normally $99" },
-      { "name": "Plus", "price": "$99.50/year", "note": "Normally $199" },
-      { "name": "Pro", "price": "$199.50/year", "note": "Normally $399" },
-      { "name": "Elite", "price": "$299.50/year", "note": "Normally $599" }
+      {
+        "name": "Basic",
+        "price": "$49.50/year",
+        "note": "Normally $99"
+      },
+      {
+        "name": "Plus",
+        "price": "$99.50/year",
+        "note": "Normally $199"
+      },
+      {
+        "name": "Pro",
+        "price": "$199.50/year",
+        "note": "Normally $399"
+      },
+      {
+        "name": "Elite",
+        "price": "$299.50/year",
+        "note": "Normally $599"
+      }
     ],
-    "perks": ["Free version available", "14-day money-back guarantee"],
+    "perks": [
+      "Free version available",
+      "14-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "A drag-and-drop form builder that beginners can use in minutes. Good for contact, payment and survey forms.",
     "best_for": "Beginners who need forms fast",
     "go_url": "https://onlinedecoded.com/go/wpforms/",
     "review_url": "https://onlinedecoded.com/wpforms-review/",
-    "source": { "type": "vendor", "url": "https://wpforms.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://wpforms.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "formidable-forms",
@@ -301,18 +517,41 @@
     "headline": "50% off Formidable Forms, from $39.50/year",
     "details": "Introductory pricing takes 50% off. Renewals are at full price.",
     "plans": [
-      { "name": "Basic", "price": "$39.50/year", "note": "Normally $79" },
-      { "name": "Plus", "price": "$99.50/year", "note": "Normally $199" },
-      { "name": "Business", "price": "$199.50/year", "note": "Normally $399" },
-      { "name": "Elite", "price": "$299.50/year", "note": "Normally $599" }
+      {
+        "name": "Basic",
+        "price": "$39.50/year",
+        "note": "Normally $79"
+      },
+      {
+        "name": "Plus",
+        "price": "$99.50/year",
+        "note": "Normally $199"
+      },
+      {
+        "name": "Business",
+        "price": "$199.50/year",
+        "note": "Normally $399"
+      },
+      {
+        "name": "Elite",
+        "price": "$299.50/year",
+        "note": "Normally $599"
+      }
     ],
-    "perks": ["Free plugin on WordPress.org", "14-day money-back guarantee"],
+    "perks": [
+      "Free plugin on WordPress.org",
+      "14-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "An advanced form builder that can power calculators, directories and small apps, not just contact forms.",
     "best_for": "Sites that need complex forms and data views",
     "go_url": "https://onlinedecoded.com/go/formidable/",
     "review_url": "https://onlinedecoded.com/formidable-forms-review/",
-    "source": { "type": "vendor", "url": "https://formidableforms.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://formidableforms.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "monsterinsights",
@@ -322,17 +561,35 @@
     "headline": "50% off MonsterInsights, from $99.50/year",
     "details": "Introductory pricing takes 50% off. Renewals are at full price.",
     "plans": [
-      { "name": "Plus (1 site)", "price": "$99.50/year", "note": "Normally $199" },
-      { "name": "Pro (5 sites)", "price": "$199.50/year", "note": "" },
-      { "name": "Agency (25 sites)", "price": "$399.50/year", "note": "" }
+      {
+        "name": "Plus (1 site)",
+        "price": "$99.50/year",
+        "note": "Normally $199"
+      },
+      {
+        "name": "Pro (5 sites)",
+        "price": "$199.50/year",
+        "note": ""
+      },
+      {
+        "name": "Agency (25 sites)",
+        "price": "$399.50/year",
+        "note": ""
+      }
     ],
-    "perks": ["14-day money-back guarantee"],
+    "perks": [
+      "14-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "Shows your Google Analytics reports inside WordPress and sets up tracking without code.",
     "best_for": "Site owners who find Google Analytics confusing",
     "go_url": "https://onlinedecoded.com/go/monsterinsights/",
     "review_url": "https://onlinedecoded.com/monsterinsights-review/",
-    "source": { "type": "vendor", "url": "https://www.monsterinsights.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.monsterinsights.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "optinmonster",
@@ -342,18 +599,41 @@
     "headline": "Save over 45% on your first year, from $9/mo",
     "details": "Plans are billed yearly. The first year is discounted, then each plan renews at its normal price.",
     "plans": [
-      { "name": "Basic", "price": "$9/mo ($108 billed today)", "note": "Renews at $210/yr" },
-      { "name": "Plus", "price": "$24/mo ($288 billed today)", "note": "Renews at $570/yr" },
-      { "name": "Pro", "price": "$29/mo ($348 billed today)", "note": "Renews at $870/yr" },
-      { "name": "Growth", "price": "$49/mo ($588 billed today)", "note": "Renews at $1,470/yr" }
+      {
+        "name": "Basic",
+        "price": "$9/mo ($108 billed today)",
+        "note": "Renews at $210/yr"
+      },
+      {
+        "name": "Plus",
+        "price": "$24/mo ($288 billed today)",
+        "note": "Renews at $570/yr"
+      },
+      {
+        "name": "Pro",
+        "price": "$29/mo ($348 billed today)",
+        "note": "Renews at $870/yr"
+      },
+      {
+        "name": "Growth",
+        "price": "$49/mo ($588 billed today)",
+        "note": "Renews at $1,470/yr"
+      }
     ],
-    "perks": ["Free test drive", "14-day money-back guarantee"],
+    "perks": [
+      "Free test drive",
+      "14-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "Popups, slide-ins and banners that turn visitors into email subscribers. You still need an email service to send mail.",
     "best_for": "Bloggers growing an email list",
     "go_url": "https://onlinedecoded.com/go/optinmonster/",
     "review_url": "https://onlinedecoded.com/optinmonster-review/",
-    "source": { "type": "vendor", "url": "https://optinmonster.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://optinmonster.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "wp-mail-smtp",
@@ -363,18 +643,40 @@
     "headline": "Save $50 on WP Mail SMTP Pro, now $49/year",
     "details": "Introductory pricing on every plan. Renewals are at full price.",
     "plans": [
-      { "name": "Pro (1 site)", "price": "$49/year", "note": "Normally $99" },
-      { "name": "Elite", "price": "$99/year", "note": "Normally $149" },
-      { "name": "Developer (20 sites)", "price": "$199/year", "note": "Normally $249" },
-      { "name": "Agency (100 sites)", "price": "$399/year", "note": "Normally $449" }
+      {
+        "name": "Pro (1 site)",
+        "price": "$49/year",
+        "note": "Normally $99"
+      },
+      {
+        "name": "Elite",
+        "price": "$99/year",
+        "note": "Normally $149"
+      },
+      {
+        "name": "Developer (20 sites)",
+        "price": "$199/year",
+        "note": "Normally $249"
+      },
+      {
+        "name": "Agency (100 sites)",
+        "price": "$399/year",
+        "note": "Normally $449"
+      }
     ],
-    "perks": ["14-day money-back guarantee"],
+    "perks": [
+      "14-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "Fixes WordPress emails that never arrive, from form alerts to order receipts.",
     "best_for": "Any site that sends form or store emails",
     "go_url": "https://onlinedecoded.com/go/wpmailsmtppro/",
     "review_url": "https://onlinedecoded.com/wp-mail-smtp-pro-review/",
-    "source": { "type": "vendor", "url": "https://wpmailsmtp.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://wpmailsmtp.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "social-snap",
@@ -384,17 +686,36 @@
     "headline": "30% off Social Snap with code GET30",
     "details": "The pricing page runs a 30% special offer on first purchase, with a countdown timer. Renewals are at full price. Listed plan prices:",
     "plans": [
-      { "name": "Plus (1 site)", "price": "$39/year", "note": "Add-ons not included" },
-      { "name": "Pro (3 sites)", "price": "$99/year", "note": "Add-ons included" },
-      { "name": "Agency (15 sites)", "price": "$299/year", "note": "" }
+      {
+        "name": "Plus (1 site)",
+        "price": "$39/year",
+        "note": "Add-ons not included"
+      },
+      {
+        "name": "Pro (3 sites)",
+        "price": "$99/year",
+        "note": "Add-ons included"
+      },
+      {
+        "name": "Agency (15 sites)",
+        "price": "$299/year",
+        "note": ""
+      }
     ],
-    "perks": ["30-day money-back guarantee"],
+    "perks": [
+      "30-day money-back guarantee"
+    ],
     "coupon": "GET30",
     "summary": "Social share buttons and click-to-tweet boxes for WordPress, with share counts and analytics.",
     "best_for": "Bloggers who want lightweight share buttons",
     "go_url": "https://onlinedecoded.com/go/socialsnap/",
     "review_url": "https://onlinedecoded.com/social-snap-review/",
-    "source": { "type": "vendor", "url": "https://socialsnap.com/pricing/", "checked": "2026-12-17", "note": "Time-limited offer. Check the timer on the vendor page." }
+    "source": {
+      "type": "vendor",
+      "url": "https://socialsnap.com/pricing/",
+      "checked": "2026-12-17",
+      "note": "Time-limited offer. Check the timer on the vendor page."
+    }
   },
   {
     "slug": "surefeedback",
@@ -404,17 +725,36 @@
     "headline": "7-day free trial, then from $199 for the first year",
     "details": "First-year prices are lower than renewals. The free trial covers 1 site and up to 50 users.",
     "plans": [
-      { "name": "Starter (5 sites)", "price": "$199 first year", "note": "Renews at $299" },
-      { "name": "Professional (20 sites)", "price": "$349 first year", "note": "Renews at $499" },
-      { "name": "Business (unlimited sites)", "price": "$699 first year", "note": "Renews at $999" }
+      {
+        "name": "Starter (5 sites)",
+        "price": "$199 first year",
+        "note": "Renews at $299"
+      },
+      {
+        "name": "Professional (20 sites)",
+        "price": "$349 first year",
+        "note": "Renews at $499"
+      },
+      {
+        "name": "Business (unlimited sites)",
+        "price": "$699 first year",
+        "note": "Renews at $999"
+      }
     ],
-    "perks": ["7-day free trial", "7-day money-back guarantee"],
+    "perks": [
+      "7-day free trial",
+      "7-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "Lets clients pin comments right on a live page, so website feedback stops getting lost in email.",
     "best_for": "Agencies and freelancers",
     "go_url": "https://onlinedecoded.com/go/projecthuddle/",
     "review_url": "https://onlinedecoded.com/surefeedback-review/",
-    "source": { "type": "vendor", "url": "https://surefeedback.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://surefeedback.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "aawp",
@@ -424,38 +764,41 @@
     "headline": "Yearly from €79 or lifetime from €299, plus a free ClickWhale license",
     "details": "Every plan includes a free one-year ClickWhale license. Prices exclude tax.",
     "plans": [
-      { "name": "1 site", "price": "€79/year", "note": "Lifetime €299" },
-      { "name": "3 sites", "price": "€129/year", "note": "Lifetime €499" },
-      { "name": "5 sites", "price": "€199/year", "note": "Lifetime €699" },
-      { "name": "10 sites", "price": "€299/year", "note": "Lifetime €899" }
+      {
+        "name": "1 site",
+        "price": "€79/year",
+        "note": "Lifetime €299"
+      },
+      {
+        "name": "3 sites",
+        "price": "€129/year",
+        "note": "Lifetime €499"
+      },
+      {
+        "name": "5 sites",
+        "price": "€199/year",
+        "note": "Lifetime €699"
+      },
+      {
+        "name": "10 sites",
+        "price": "€299/year",
+        "note": "Lifetime €899"
+      }
     ],
-    "perks": ["30-day money-back guarantee", "Free ClickWhale license for a year"],
+    "perks": [
+      "30-day money-back guarantee",
+      "Free ClickWhale license for a year"
+    ],
     "coupon": null,
     "summary": "Builds Amazon product boxes, tables and bestseller lists for affiliate sites.",
     "best_for": "Amazon affiliate sites",
     "go_url": "https://onlinedecoded.com/go/aawp/",
     "review_url": "https://onlinedecoded.com/aawp-review/",
-    "source": { "type": "vendor", "url": "https://getaawp.com/pricing/", "checked": "2026-12-17" }
-  },
-  {
-    "slug": "clickwhale",
-    "name": "ClickWhale",
-    "category": "wordpress-plugins",
-    "badge": "Free version",
-    "headline": "Free version, Pro from €79/year or €299 lifetime",
-    "details": "The free version works on unlimited sites. Pro comes in yearly and lifetime licenses. Prices exclude tax.",
-    "plans": [
-      { "name": "Personal (1 site)", "price": "€79/year", "note": "Lifetime €299" },
-      { "name": "3 sites", "price": "€129/year", "note": "Lifetime €499" },
-      { "name": "10 sites", "price": "€299/year", "note": "Lifetime €699" }
-    ],
-    "perks": ["Free version", "30-day money-back guarantee"],
-    "coupon": null,
-    "summary": "A link manager for short links, click tracking and affiliate links in WordPress.",
-    "best_for": "Affiliate marketers and link-heavy blogs",
-    "go_url": "https://onlinedecoded.com/go/clickwhale/",
-    "review_url": "https://onlinedecoded.com/clickwhale-review/",
-    "source": { "type": "vendor", "url": "https://clickwhale.pro/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://getaawp.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "semrush",
@@ -465,18 +808,41 @@
     "headline": "Save up to 17% with annual billing, plus a 7-day free trial",
     "details": "Annual billing brings the SEO plan down from $139 a month. There is also a free plan, and paid plans come with a free trial.",
     "plans": [
-      { "name": "SEO", "price": "$117.33/mo", "note": "Billed annually, instead of $139 monthly" },
-      { "name": "Starter", "price": "$165.17/mo", "note": "Billed annually" },
-      { "name": "Pro+", "price": "$248.17/mo", "note": "Billed annually" },
-      { "name": "Advanced", "price": "$455.67/mo", "note": "Billed annually" }
+      {
+        "name": "SEO",
+        "price": "$117.33/mo",
+        "note": "Billed annually, instead of $139 monthly"
+      },
+      {
+        "name": "Starter",
+        "price": "$165.17/mo",
+        "note": "Billed annually"
+      },
+      {
+        "name": "Pro+",
+        "price": "$248.17/mo",
+        "note": "Billed annually"
+      },
+      {
+        "name": "Advanced",
+        "price": "$455.67/mo",
+        "note": "Billed annually"
+      }
     ],
-    "perks": ["Free plan, no card needed", "7-day free trial on paid plans"],
+    "perks": [
+      "Free plan, no card needed",
+      "7-day free trial on paid plans"
+    ],
     "coupon": null,
     "summary": "An all-in-one SEO suite for keyword research, competitor checks, site audits and rank tracking.",
     "best_for": "Serious SEOs and agencies",
     "go_url": "https://onlinedecoded.com/go/semrush/",
     "review_url": "https://onlinedecoded.com/semrush-review/",
-    "source": { "type": "vendor", "url": "https://www.semrush.com/prices/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.semrush.com/prices/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "kwfinder",
@@ -486,16 +852,31 @@
     "headline": "Save 35% on Mangools with annual billing, from $18.85/mo",
     "details": "KWFinder comes with every Mangools plan. Annual billing saves about 35% compared with monthly.",
     "plans": [
-      { "name": "Mangools Basic", "price": "$18.85/mo", "note": "Billed annually, save $139.80" },
-      { "name": "Mangools Premium", "price": "$26.35/mo", "note": "Billed annually, save $169.80" }
+      {
+        "name": "Mangools Basic",
+        "price": "$18.85/mo",
+        "note": "Billed annually, save $139.80"
+      },
+      {
+        "name": "Mangools Premium",
+        "price": "$26.35/mo",
+        "note": "Billed annually, save $169.80"
+      }
     ],
-    "perks": ["Free account", "Refund within 48 hours of payment"],
+    "perks": [
+      "Free account",
+      "Refund within 48 hours of payment"
+    ],
     "coupon": null,
     "summary": "A simple keyword tool that is great at finding low-competition keywords for niche sites.",
     "best_for": "Niche site builders",
     "go_url": "https://onlinedecoded.com/go/kwfinder/",
     "review_url": "https://onlinedecoded.com/kwfinder-review/",
-    "source": { "type": "vendor", "url": "https://mangools.com/plans-and-pricing", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://mangools.com/plans-and-pricing",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "seo-powersuite",
@@ -505,18 +886,41 @@
     "headline": "Free forever version, save up to 34% on multi-year licenses",
     "details": "The free version has no time limit. Paid licenses cost less per year on 2-year (save 20%) and 3-year (save 34%) plans. Paid plans also include 100% off the RankDots Starter plan for the first year and a free SEO course.",
     "plans": [
-      { "name": "Free", "price": "$0", "note": "Free forever" },
-      { "name": "Professional", "price": "$349/year", "note": "1-year plan" },
-      { "name": "Enterprise", "price": "$599/year", "note": "1-year plan" },
-      { "name": "Top tier", "price": "$899/year", "note": "1-year plan" }
+      {
+        "name": "Free",
+        "price": "$0",
+        "note": "Free forever"
+      },
+      {
+        "name": "Professional",
+        "price": "$349/year",
+        "note": "1-year plan"
+      },
+      {
+        "name": "Enterprise",
+        "price": "$599/year",
+        "note": "1-year plan"
+      },
+      {
+        "name": "Top tier",
+        "price": "$899/year",
+        "note": "1-year plan"
+      }
     ],
-    "perks": ["Free forever version", "Free RankDots Starter for the first year"],
+    "perks": [
+      "Free forever version",
+      "Free RankDots Starter for the first year"
+    ],
     "coupon": null,
     "summary": "Desktop software for audits, rank tracking and link research. Cheaper over time than most cloud SEO tools.",
     "best_for": "SEOs tracking many sites on a budget",
     "go_url": "https://onlinedecoded.com/go/seopowersuitediscount/",
     "review_url": "https://onlinedecoded.com/seo-powersuite-review/",
-    "source": { "type": "vendor", "url": "https://www.link-assistant.com/pricing.html", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.link-assistant.com/pricing.html",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "systeme-io",
@@ -526,18 +930,41 @@
     "headline": "Free forever plan, and 2 months free on annual billing",
     "details": "The free plan never expires and needs no card. Paid plans start at $17 a month, and annual billing gives 2 months free.",
     "plans": [
-      { "name": "Free", "price": "$0", "note": "2,000 contacts, 3 funnels, 1 course" },
-      { "name": "Startup", "price": "$17/mo", "note": "" },
-      { "name": "Webinar", "price": "$47/mo", "note": "" },
-      { "name": "Unlimited", "price": "$97/mo", "note": "" }
+      {
+        "name": "Free",
+        "price": "$0",
+        "note": "2,000 contacts, 3 funnels, 1 course"
+      },
+      {
+        "name": "Startup",
+        "price": "$17/mo",
+        "note": ""
+      },
+      {
+        "name": "Webinar",
+        "price": "$47/mo",
+        "note": ""
+      },
+      {
+        "name": "Unlimited",
+        "price": "$97/mo",
+        "note": ""
+      }
     ],
-    "perks": ["Free plan, no card needed", "2 months free on annual billing"],
+    "perks": [
+      "Free plan, no card needed",
+      "2 months free on annual billing"
+    ],
     "coupon": null,
     "summary": "Funnels, email, courses and affiliate programs in one tool. A cheap way to start selling online.",
     "best_for": "Solo creators selling courses or digital products",
     "go_url": "https://onlinedecoded.com/go/systeme/",
     "review_url": "https://onlinedecoded.com/systeme-io-review/",
-    "source": { "type": "vendor", "url": "https://systeme.io/pricing", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://systeme.io/pricing",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "tailwind",
@@ -547,50 +974,36 @@
     "headline": "Save 40% with annual billing, from $11.99/mo",
     "details": "Annual plans are billed upfront for the year. You can start free with no card, and non-profits get 50% off any product.",
     "plans": [
-      { "name": "Pinterest SEO or Engagement", "price": "$11.99/mo", "note": "Annual, $14.99 monthly" },
-      { "name": "Pin Scheduling & Creation", "price": "$17.99/mo", "note": "Annual, $29.99 monthly" },
-      { "name": "Bundle", "price": "$29.98/mo", "note": "Annual, saves $180 a year" }
+      {
+        "name": "Pinterest SEO or Engagement",
+        "price": "$11.99/mo",
+        "note": "Annual, $14.99 monthly"
+      },
+      {
+        "name": "Pin Scheduling & Creation",
+        "price": "$17.99/mo",
+        "note": "Annual, $29.99 monthly"
+      },
+      {
+        "name": "Bundle",
+        "price": "$29.98/mo",
+        "note": "Annual, saves $180 a year"
+      }
     ],
-    "perks": ["Free to start, no card needed", "50% off for non-profits"],
+    "perks": [
+      "Free to start, no card needed",
+      "50% off for non-profits"
+    ],
     "coupon": null,
     "summary": "A Pinterest scheduler and design tool that saves hours if Pinterest sends you real traffic.",
     "best_for": "Bloggers who get traffic from Pinterest",
     "go_url": "https://onlinedecoded.com/go/tailwind/",
     "review_url": "https://onlinedecoded.com/tailwind-review/",
-    "source": { "type": "vendor", "url": "https://www.tailwindapp.com/pricing", "checked": "2026-12-17" }
-  },
-  {
-    "slug": "awin",
-    "name": "Awin",
-    "category": "marketing",
-    "badge": "Free to join",
-    "headline": "Free to join for publishers",
-    "details": "Joining is free apart from a small deposit that is refunded with your first payment ($5 in the US), per our review.",
-    "plans": [],
-    "perks": ["30,000+ brands", "Low payout threshold"],
-    "coupon": null,
-    "summary": "A global affiliate network with thousands of brands. Since ShareASale closed, most of its merchants now live here.",
-    "best_for": "Affiliate marketers of any size",
-    "go_url": "https://www.awin.com/",
-    "go_is_affiliate": false,
-    "review_url": "https://onlinedecoded.com/awin-review/",
-    "source": { "type": "review", "url": "https://onlinedecoded.com/awin-review/", "checked": "2026-12-04" }
-  },
-  {
-    "slug": "learndash-cloud",
-    "name": "LearnDash Cloud",
-    "category": "marketing",
-    "badge": null,
-    "headline": "Hosted course platform on WordPress",
-    "details": "LearnDash pricing now lives on Liquid Web's site, and we could not tie a clear price to LearnDash Cloud today. Click through to see the live offer.",
-    "plans": [],
-    "perks": [],
-    "coupon": null,
-    "summary": "LearnDash with hosting included, so you can launch a WordPress course site without managing a server.",
-    "best_for": "Course creators who want WordPress without the setup",
-    "go_url": "https://onlinedecoded.com/go/learndashcloud/",
-    "review_url": "https://onlinedecoded.com/learndash-cloud-review/",
-    "source": null
+    "source": {
+      "type": "vendor",
+      "url": "https://www.tailwindapp.com/pricing",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "grammarly",
@@ -600,13 +1013,19 @@
     "headline": "Free grammar checker, with paid upgrades",
     "details": "Grammarly has a free plan. Paid prices vary by country, so check the live page for yours.",
     "plans": [],
-    "perks": ["Free plan"],
+    "perks": [
+      "Free plan"
+    ],
     "coupon": null,
     "summary": "A writing assistant that catches grammar, spelling and tone problems as you type.",
     "best_for": "Anyone who writes every day",
     "go_url": "https://onlinedecoded.com/go/grammarly/",
     "review_url": "https://onlinedecoded.com/grammarly-review-free-grammar-check-online/",
-    "source": { "type": "vendor", "url": "https://www.grammarly.com/plans", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.grammarly.com/plans",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "quillbot",
@@ -616,13 +1035,19 @@
     "headline": "Free plan, Premium is cheaper billed annually",
     "details": "QuillBot has a free plan. Premium costs less per month on annual billing. Prices vary by country, so check the live page for yours.",
     "plans": [],
-    "perks": ["Free plan"],
+    "perks": [
+      "Free plan"
+    ],
     "coupon": null,
     "summary": "Rewords sentences in different styles and checks grammar. Handy for rewrites, less so for long drafts.",
     "best_for": "Students and editors who rewrite a lot",
     "go_url": "https://onlinedecoded.com/go/quillbot/",
     "review_url": "https://onlinedecoded.com/quillbot-review/",
-    "source": { "type": "vendor", "url": "https://quillbot.com/premium", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://quillbot.com/premium",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "nordvpn",
@@ -632,17 +1057,36 @@
     "headline": "Up to 78% off plus 3 extra months, from $2.99/mo",
     "details": "2-year plans come with 3 extra months. The intro price covers the first 27 months, then the plan renews yearly.",
     "plans": [
-      { "name": "2-year entry plan", "price": "$2.99/mo", "note": "Save 74%, $80.73 for 27 months, renews at $139.08/yr" },
-      { "name": "2-year middle plan", "price": "$3.89/mo", "note": "Save 78%, $105.03 for 27 months, renews at $219.48/yr" },
-      { "name": "2-year top plan", "price": "$5.89/mo", "note": "Save 76%, $159.03 for 27 months, renews at $301.08/yr" }
+      {
+        "name": "2-year entry plan",
+        "price": "$2.99/mo",
+        "note": "Save 74%, $80.73 for 27 months, renews at $139.08/yr"
+      },
+      {
+        "name": "2-year middle plan",
+        "price": "$3.89/mo",
+        "note": "Save 78%, $105.03 for 27 months, renews at $219.48/yr"
+      },
+      {
+        "name": "2-year top plan",
+        "price": "$5.89/mo",
+        "note": "Save 76%, $159.03 for 27 months, renews at $301.08/yr"
+      }
     ],
-    "perks": ["3 extra months on 2-year plans", "30-day money-back guarantee"],
+    "perks": [
+      "3 extra months on 2-year plans",
+      "30-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "A fast, well-known VPN with strong apps. Long plans are much cheaper than paying monthly.",
     "best_for": "Travelers and privacy-minded users",
     "go_url": "https://onlinedecoded.com/go/nordvpn/",
     "review_url": "https://onlinedecoded.com/nordvpn-review/",
-    "source": { "type": "vendor", "url": "https://nordvpn.com/pricing/", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://nordvpn.com/pricing/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "slug": "pcloud",
@@ -652,37 +1096,40 @@
     "headline": "Lifetime cloud storage deals, save up to $2,100",
     "details": "Pay once for lifetime storage. Current lifetime prices on the pricing page:",
     "plans": [
-      { "name": "Family 2 TB lifetime", "price": "$549", "note": "Save $450" },
-      { "name": "Family 5 TB lifetime", "price": "$999", "note": "Save $1,000" },
-      { "name": "Family 10 TB lifetime", "price": "$1,399", "note": "Save $2,100" },
-      { "name": "3in1 Bundle", "price": "$759", "note": "Save $1,168" }
+      {
+        "name": "Family 2 TB lifetime",
+        "price": "$549",
+        "note": "Save $450"
+      },
+      {
+        "name": "Family 5 TB lifetime",
+        "price": "$999",
+        "note": "Save $1,000"
+      },
+      {
+        "name": "Family 10 TB lifetime",
+        "price": "$1,399",
+        "note": "Save $2,100"
+      },
+      {
+        "name": "3in1 Bundle",
+        "price": "$759",
+        "note": "Save $1,168"
+      }
     ],
-    "perks": ["One-time payment, no renewals", "14-day money-back guarantee"],
+    "perks": [
+      "One-time payment, no renewals",
+      "14-day money-back guarantee"
+    ],
     "coupon": null,
     "summary": "Cloud storage best known for lifetime plans. Great value if you keep it for years.",
     "best_for": "Families and photographers with lots of files",
     "go_url": "https://onlinedecoded.com/go/pcloud/",
     "review_url": "https://onlinedecoded.com/pcloud-review/",
-    "source": { "type": "vendor", "url": "https://www.pcloud.com/cloud-storage-pricing-plans.html", "checked": "2026-12-17" }
-  },
-  {
-    "slug": "smugmug",
-    "name": "SmugMug",
-    "category": "privacy-storage",
-    "badge": "Free trial",
-    "headline": "14-day free trial, then from $20/mo billed annually",
-    "details": "Try any plan free for 14 days first.",
-    "plans": [
-      { "name": "Direct", "price": "$20/mo", "note": "Billed annually" },
-      { "name": "Portfolio", "price": "$23.50/mo", "note": "Billed annually" },
-      { "name": "Pro", "price": "$37/mo", "note": "Billed annually" }
-    ],
-    "perks": ["14-day free trial"],
-    "coupon": null,
-    "summary": "Photo portfolios, client galleries and print sales in one place.",
-    "best_for": "Photographers selling prints",
-    "go_url": "https://onlinedecoded.com/go/smugmug/",
-    "review_url": "https://onlinedecoded.com/smugmug-review/",
-    "source": { "type": "vendor", "url": "https://www.smugmug.com/plans", "checked": "2026-12-17" }
+    "source": {
+      "type": "vendor",
+      "url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
+      "checked": "2026-12-17"
+    }
   }
 ]

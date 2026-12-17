@@ -5,12 +5,33 @@
   "mainSite": "https://onlinedecoded.com",
   "description": "Verified deals and coupons on the hosting, WordPress, SEO and blogging tools we have reviewed on OnlineDecoded.",
   "categories": [
-    { "slug": "web-hosting", "name": "Web Hosting" },
-    { "slug": "wordpress-themes", "name": "WordPress Themes" },
-    { "slug": "wordpress-plugins", "name": "WordPress Plugins" },
-    { "slug": "seo-tools", "name": "SEO Tools" },
-    { "slug": "marketing", "name": "Marketing" },
-    { "slug": "writing", "name": "Writing Tools" },
-    { "slug": "privacy-storage", "name": "Privacy, Storage & Photos" }
+    {
+      "slug": "web-hosting",
+      "name": "Web Hosting"
+    },
+    {
+      "slug": "wordpress-themes",
+      "name": "WordPress Themes"
+    },
+    {
+      "slug": "wordpress-plugins",
+      "name": "WordPress Plugins"
+    },
+    {
+      "slug": "seo-tools",
+      "name": "SEO Tools"
+    },
+    {
+      "slug": "marketing",
+      "name": "Marketing"
+    },
+    {
+      "slug": "writing",
+      "name": "Writing Tools"
+    },
+    {
+      "slug": "privacy-storage",
+      "name": "Privacy & Storage"
+    }
   ]
 }
