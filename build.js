@@ -94,12 +94,18 @@ ${body}
       <h2>Found an offer that has ended?</h2>
       <p>Let us know and we will work to bring it back as soon as possible.</p>
     </div>
-    <a class="btn btn-secondary" href="${esc(site.mainSite)}/contact/">Report an ended offer</a>
+    <a class="btn btn-secondary" href="${esc(site.mainSite)}/contact-us/">Report an ended offer</a>
   </div>
 </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
+    <nav class="footer-links" aria-label="OnlineDecoded">
+      <a href="${esc(site.mainSite)}/about/">About</a>
+      <a href="${esc(site.mainSite)}/contact-us/">Contact</a>
+      <a href="https://tools.onlinedecoded.com/">Free Tools</a>
+      <a href="https://blackfriday.onlinedecoded.com/">Black Friday Deals</a>
+    </nav>
     <p><strong>How we list deals.</strong> Every product here has a full review on <a href="${esc(site.mainSite)}/">OnlineDecoded</a>. Prices and discounts come from the vendor's own pricing page or from our review, and each deal shows when it was checked. Offers change often, so the vendor's checkout price is the one that counts.</p>
     <p><strong>Affiliate disclosure.</strong> Some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>
     <p class="muted">&copy; ${new Date().getUTCFullYear()} OnlineDecoded</p>
