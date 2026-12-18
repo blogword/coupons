@@ -104,6 +104,7 @@ ${body}
       <a href="${esc(site.mainSite)}/about/">About</a>
       <a href="${esc(site.mainSite)}/contact-us/">Contact</a>
       <a href="https://tools.onlinedecoded.com/">Free Tools</a>
+      <a href="${href('/')}">Deals &amp; Coupons</a>
       <a href="https://blackfriday.onlinedecoded.com/">Black Friday Deals</a>
     </nav>
     <p><strong>How we list deals.</strong> Every product here has a full review on <a href="${esc(site.mainSite)}/">OnlineDecoded</a>. Prices and discounts come from the vendor's own pricing page or from our review, and each deal shows when it was checked. Offers change often, so the vendor's checkout price is the one that counts.</p>
